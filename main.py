@@ -484,7 +484,7 @@ with st.expander("Diagnostics — package versions & environment"):
         "platform": platform.platform(),
         "streamlit": st.__version__,
         "pandas": pd.__version__,
-        "plotly": px.__version__,
+        # "plotly": px.__version__,
         "kaleido_installed": have_kaleido(),
     })
 
